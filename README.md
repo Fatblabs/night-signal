@@ -59,6 +59,14 @@ When discovery or connectivity is unreliable, try a regular home Wi-Fi network. 
 
 Once installed, open Night Signal from the watch's app list.
 
+### Updating to a new release
+
+1. Save any local changes you want to keep, note your Personal Team and bundle identifier, and close the old project in Xcode.
+2. **Delete the entire previous Night Signal project folder from your Mac** before downloading or cloning the new version from GitHub. Extract the new download into a clean folder.
+3. Open the new **Night Signal.xcodeproj**, select the same Personal Team and bundle identifier, and press **⌘R** with your watch selected.
+
+Keep the existing app installed on your watch so Xcode can update it in place and preserve its local history.
+
 ### Free signing expires every seven days
 
 Apple's Personal Team provisioning profiles expire seven days after issuance. Reconnect the watch to Xcode and press **⌘R** again to renew the installation. Use the same Apple Account, team, and bundle identifier to update the existing app in place. This also applies when installing new versions of Night Signal. [Apple's Personal Team documentation](https://developer.apple.com/help/account/basics/about-your-developer-account/)
