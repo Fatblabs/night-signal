@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15AB0000DE17000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000011 /* Assets.xcassets */; };
+		15AB0000DE170000000000C8 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000064 /* DemoData.swift */; };
+		15AB0000DE170000000000C9 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000065 /* Design.swift */; };
+		15AB0000DE170000000000CA /* HealthReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000066 /* HealthReader.swift */; };
+		15AB0000DE170000000000CB /* NightDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000067 /* NightDetails.swift */; };
+		15AB0000DE170000000000CC /* NightSignalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000068 /* NightSignalApp.swift */; };
+		15AB0000DE170000000000CD /* NightStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000069 /* NightStore.swift */; };
+		15AB0000DE170000000000CE /* Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006A /* Timeline.swift */; };
+		15AB0000DE170000000000CF /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006B /* TrendsView.swift */; };
+		15AB0000DE170000000000D0 /* Sleep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006C /* Sleep.swift */; };
+		15AB0000DE170000000000D1 /* Trends.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006D /* Trends.swift */; };
+		15AB0000DE170000000000D2 /* Vitals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006E /* Vitals.swift */; };
+		15AB0000DE170000000000D3 /* Summaries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE1700000000006F /* Summaries.swift */; };
+		15AB0000DE170000000000D4 /* SleepCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000070 /* SleepCoach.swift */; };
+		15AB0000DE170000000000D5 /* SummaryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000071 /* SummaryViews.swift */; };
+		15AB0000DE170000000000D6 /* CoachingEvidence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AB0000DE17000000000072 /* CoachingEvidence.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15AB0000DE17000000000003 /* Night Signal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "Night Signal.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		15AB0000DE17000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		15AB0000DE17000000000012 /* NightSignal.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NightSignal.entitlements; sourceTree = "<group>"; };
+		15AB0000DE17000000000064 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000065 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000066 /* HealthReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthReader.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000067 /* NightDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightDetails.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000068 /* NightSignalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightSignalApp.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000069 /* NightStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightStore.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006A /* Timeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timeline.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006B /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006C /* Sleep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sleep.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006D /* Trends.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trends.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006E /* Vitals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vitals.swift; sourceTree = "<group>"; };
+		15AB0000DE1700000000006F /* Summaries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Summaries.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000070 /* SleepCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepCoach.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000071 /* SummaryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryViews.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000072 /* CoachingEvidence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachingEvidence.swift; sourceTree = "<group>"; };
+		15AB0000DE17000000000073 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		15AB0000DE17000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15AB0000DE17000000000004 = {
+			isa = PBXGroup;
+			children = (
+				15AB0000DE1700000000000F /* WatchApp */,
+				15AB0000DE17000000000010 /* SleepCore */,
+				15AB0000DE17000000000073 /* Signing.xcconfig */,
+				15AB0000DE17000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		15AB0000DE17000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				15AB0000DE17000000000003 /* Night Signal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		15AB0000DE1700000000000F /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				15AB0000DE17000000000064 /* DemoData.swift */,
+				15AB0000DE17000000000065 /* Design.swift */,
+				15AB0000DE17000000000066 /* HealthReader.swift */,
+				15AB0000DE17000000000067 /* NightDetails.swift */,
+				15AB0000DE17000000000068 /* NightSignalApp.swift */,
+				15AB0000DE17000000000069 /* NightStore.swift */,
+				15AB0000DE17000000000071 /* SummaryViews.swift */,
+				15AB0000DE1700000000006A /* Timeline.swift */,
+				15AB0000DE1700000000006B /* TrendsView.swift */,
+				15AB0000DE17000000000011 /* Assets.xcassets */,
+				15AB0000DE17000000000012 /* NightSignal.entitlements */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		15AB0000DE17000000000010 /* SleepCore */ = {
+			isa = PBXGroup;
+			children = (
+				15AB0000DE1700000000006C /* Sleep.swift */,
+				15AB0000DE17000000000070 /* SleepCoach.swift */,
+				15AB0000DE17000000000072 /* CoachingEvidence.swift */,
+				15AB0000DE1700000000006F /* Summaries.swift */,
+				15AB0000DE1700000000006D /* Trends.swift */,
+				15AB0000DE1700000000006E /* Vitals.swift */,
+			);
+			path = SleepCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15AB0000DE17000000000002 /* Night Signal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15AB0000DE1700000000000A /* Build configuration list for PBXNativeTarget "Night Signal" */;
+			buildPhases = (
+				15AB0000DE17000000000006 /* Sources */,
+				15AB0000DE17000000000008 /* Frameworks */,
+				15AB0000DE17000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Night Signal";
+			productName = "Night Signal";
+			productReference = 15AB0000DE17000000000003 /* Night Signal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		15AB0000DE17000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					15AB0000DE17000000000002 = {
+						CreatedOnToolsVersion = 27.3;
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 15AB0000DE17000000000009 /* Build configuration list for PBXProject "Night Signal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 15AB0000DE17000000000004;
+			productRefGroup = 15AB0000DE17000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				15AB0000DE17000000000002 /* Night Signal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15AB0000DE17000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15AB0000DE17000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		15AB0000DE17000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15AB0000DE170000000000C8 /* DemoData.swift in Sources */,
+				15AB0000DE170000000000C9 /* Design.swift in Sources */,
+				15AB0000DE170000000000CA /* HealthReader.swift in Sources */,
+				15AB0000DE170000000000CB /* NightDetails.swift in Sources */,
+				15AB0000DE170000000000CC /* NightSignalApp.swift in Sources */,
+				15AB0000DE170000000000CD /* NightStore.swift in Sources */,
+				15AB0000DE170000000000CE /* Timeline.swift in Sources */,
+				15AB0000DE170000000000CF /* TrendsView.swift in Sources */,
+				15AB0000DE170000000000D0 /* Sleep.swift in Sources */,
+				15AB0000DE170000000000D1 /* Trends.swift in Sources */,
+				15AB0000DE170000000000D2 /* Vitals.swift in Sources */,
+				15AB0000DE170000000000D3 /* Summaries.swift in Sources */,
+				15AB0000DE170000000000D4 /* SleepCoach.swift in Sources */,
+				15AB0000DE170000000000D6 /* CoachingEvidence.swift in Sources */,
+				15AB0000DE170000000000D5 /* SummaryViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		15AB0000DE1700000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		15AB0000DE1700000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		15AB0000DE1700000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15AB0000DE17000000000073 /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/NightSignal.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Night Signal";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Night Signal reads sleep, overnight vitals, and workouts to compare patterns on this watch.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nightsignal.private.watchapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.3;
+			};
+			name = Debug;
+		};
+		15AB0000DE1700000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15AB0000DE17000000000073 /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/NightSignal.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Night Signal";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Night Signal reads sleep, overnight vitals, and workouts to compare patterns on this watch.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nightsignal.private.watchapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.3;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		15AB0000DE17000000000009 /* Build configuration list for PBXProject "Night Signal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15AB0000DE1700000000000B /* Debug */,
+				15AB0000DE1700000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15AB0000DE1700000000000A /* Build configuration list for PBXNativeTarget "Night Signal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15AB0000DE1700000000000D /* Debug */,
+				15AB0000DE1700000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 15AB0000DE17000000000001 /* Project object */;
+}
